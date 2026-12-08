@@ -11,6 +11,7 @@
 
 import { formatGroupedRecords } from './records.js';
 import { buildAiJourneySignature } from './aiSignature.js';
+import { drawPbrStarShard } from './pbrShardRenderer.js';
 
 export const CARD_WIDTH = 1080;
 export const CARD_HEIGHT = 1350;
@@ -796,8 +797,8 @@ export async function renderAnniversaryCard(
     drawHistoryBlock(ctx, grouped, { zoneTop: 400, zoneBottom: 654, darkMode: false });
   }
 
-  // 5. Common 3D Star Shard with Perspective Engraved Name + "MAD STARS 20th"
-  drawStarShardWithEngravings(ctx, participantName, {
+  // 5. PBR Studio 3D Star Shard with Normal-Mapped Laser Engraving + "MAD STARS 20th"
+  drawPbrStarShard(ctx, participantName, {
     yOffset: isStory ? 395 : isAiDark ? 12 : 0,
     darkMode: isAiDark,
     accentColor: sig?.spectrum[0]?.color || '#8B5CF6',
