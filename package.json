@@ -1,0 +1,15 @@
+{
+  "name": "mad-stars-20th-anniversary",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "MAD STARS 20th Anniversary Campaign Landing Page Prototype — DISCOVER: Stars in their own light",
+  "scripts": {
+    "dev": "vite --port 5173",
+    "build": "vite build",
+    "preview": "vite preview --port 4173"
+  },
+  "devDependencies": {
+    "vite": "^6.2.0"
+  }
+}

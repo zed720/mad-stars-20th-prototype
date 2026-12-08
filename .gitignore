@@ -1,0 +1,5 @@
+node_modules/
+dist/
+.DS_Store
+PROPOSAL_AI_IDEAS.md
+*.log
